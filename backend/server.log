@@ -1,0 +1,105 @@
+◇ injected env (7) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+🚀 Server running on port 5000
+✅ PostgreSQL connected
+✅ PostgreSQL connected
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
+TypeError: Cannot destructure property 'message' of 'req.body' as it is undefined.
+    at joinClub (C:\Users\User\Desktop\campusconnect\backend\controllers\clubController.js:72:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at auth (C:\Users\User\Desktop\campusconnect\backend\middleware\auth.js:8:5)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\campusconnect\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\campusconnect\backend\node_modules\router\index.js:295:15
